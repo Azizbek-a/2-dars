@@ -1,0 +1,42 @@
+*{
+    margin: 100px auto;
+    padding: 1px ;
+}
+.bigboks{
+    width: 1440px;
+    height: 1024px;
+    background-color: #2A5D5A;
+}
+.text{
+    width: 636px;
+    height: 116px;
+    font-family: Inter;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 64px;
+    background-color: black;
+    margin: 22px auto;
+    color: white;
+    text-align: center;
+}
+.boks{
+    width: 1000px;
+    height: 638px;
+    background: #000000;
+    border: 10px solid #FF0606
+}
+.hash{
+    width: 896px;
+    height: 259px;
+    background: #1FE8B7;
+    margin: 30px auto ;
+}
+.jash{
+    width: 817px;
+    height: 51px;
+    font-family: Inter;
+font-weight: 700;
+font-style: Bold;
+font-size: 24px;
+}
+
